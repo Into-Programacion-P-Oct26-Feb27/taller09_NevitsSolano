@@ -1,3 +1,5 @@
+INTEGRANTES: Stiven Solano - Gabriel Calva
+
 # Taller 9 (Laboratorio)
 ## Construcción de programas usando arreglos unidimensionales
 
