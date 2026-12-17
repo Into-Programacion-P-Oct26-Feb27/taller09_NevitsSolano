@@ -51,7 +51,7 @@ public class Ejercicio00 {
         /*
         
         Estudiante:Luis, materia 1: 8.10, materia 2: 7.9. Promedio final: 8,0000
-        */
+         */
     }
 
 }
